@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connectify - Project Presentation</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/theme/white.css">
+    <style>
+        .reveal .slides section {
+            text-align: left;
+        }
+        .reveal h1, .reveal h2, .reveal h3 {
+            color: #7c3aed;
+            font-weight: bold;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .feature-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 10px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .tech-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9em;
+        }
+        .challenge-item {
+            background: #fff5f5;
+            padding: 15px;
+            border-left: 4px solid #f56565;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .accomplishment-item {
+            background: #f0fff4;
+            padding: 15px;
+            border-left: 4px solid #48bb78;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .stats-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 20px;
+        }
+        .stats-number {
+            font-size: 3em;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .logo-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .emoji-large {
+            font-size: 4em;
+            margin: 20px;
+        }
+        .slide-title {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+        }
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        .highlight-box {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Title Slide -->
+            <section>
+                <div class="logo-container">
+                    <div class="emoji-large">🎓</div>
+                    <h1 class="gradient-text" style="font-size: 3.5em; margin: 20px 0;">Connectify</h1>
+                    <h2 style="color: #4a5568; font-size: 1.8em; margin-top: 20px;">
+                        Connecting College Students Through Shared Emotions
+                    </h2>
+                    <p style="font-size: 1.2em; color: #718096; margin-top: 40px;">
+                        An AI-Powered Platform to Combat Loneliness on Campus
+                    </p>
+                </div>
+            </section>
+
+            <!-- Problem Statement -->
+            <section>
+                <h2 class="slide-title gradient-text">The Problem</h2>
+                <div class="two-column">
+                    <div>
+                        <h3 style="color: #e53e3e;">😔 Loneliness Epidemic</h3>
+                        <ul style="font-size: 0.9em; line-height: 1.8;">
+                            <li>Many college students struggle to find meaningful connections</li>
+                            <li>Especially introverted students or those having a hard time</li>
+                            <li>Traditional platforms prioritize quantity over quality</li>
+                            <li>No focus on local, meetable connections</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 style="color: #3182ce;">💡 Our Solution</h3>
+                        <ul style="font-size: 0.9em; line-height: 1.8;">
+                            <li>College-specific matching</li>
+                            <li>AI-powered emotion-based connections</li>
+                            <li>Students from the same college</li>
+                            <li>Authentic, local friendships</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- What It Does -->
+            <section>
+                <h2 class="slide-title gradient-text">What Connectify Does</h2>
+                <div class="feature-card">
+                    <h3>🎯 College-Specific Interest Matching</h3>
+                    <p>Students select their college from 50+ US colleges and share their thoughts and feelings. Our AI finds students from the same college with similar emotions using vector embeddings.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>💬 Smart Chat System</h3>
+                    <p>AI-generated ice breaker messages, personalized questions, and natural conversation flow to help students connect authentically.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📅 Scheduling & Meetups</h3>
+                    <p>Easy scheduling with date, time, and location. AI detects "meet" keyword and automatically sends scheduled connects with RSVP system.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📸 Memory Wall</h3>
+                    <p>Beautiful cork board-style display of positive reflections from people you've met, with LED string lights and polaroid-style cards.</p>
+                </div>
+            </section>
+
+            <!-- How We Built It - Tech Stack -->
+            <section>
+                <h2 class="slide-title gradient-text">Technology Stack</h2>
+                <div style="text-align: center;">
+                    <h3 style="color: #4a5568; margin-bottom: 30px;">Frontend</h3>
+                    <div>
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">TypeScript</span>
+                        <span class="tech-badge">Tailwind CSS</span>
+                        <span class="tech-badge">Vite</span>
+                        <span class="tech-badge">shadcn/ui</span>
+                    </div>
+                    <h3 style="color: #4a5568; margin: 40px 0 30px 0;">Backend</h3>
+                    <div>
+                        <span class="tech-badge">FastAPI</span>
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">OpenAI API</span>
+                        <span class="tech-badge">Supabase</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                    </div>
+                    <h3 style="color: #4a5568; margin: 40px 0 30px 0;">AI & ML</h3>
+                    <div>
+                        <span class="tech-badge">GPT-3.5-turbo</span>
+                        <span class="tech-badge">text-embedding-3-small</span>
+                        <span class="tech-badge">Vector Similarity</span>
+                        <span class="tech-badge">Cosine Similarity</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How We Built It - Architecture -->
+            <section>
+                <h2 class="slide-title gradient-text">How We Built It</h2>
+                <div class="two-column">
+                    <div>
+                        <h3>🔧 Backend Architecture</h3>
+                        <ul style="font-size: 0.85em; line-height: 2;">
+                            <li><strong>Vector Embeddings:</strong> Convert user queries to 1536-dimensional vectors</li>
+                            <li><strong>Database:</strong> Supabase PostgreSQL with college filtering</li>
+                            <li><strong>Similarity Search:</strong> Cosine similarity algorithm (50%+ threshold)</li>
+                            <li><strong>College Filtering:</strong> Indexed queries for same-college matches</li>
+                            <li><strong>AI Integration:</strong> GPT-3.5 for ice breakers, chat, and reflections</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>🎨 Frontend Architecture</h3>
+                        <ul style="font-size: 0.85em; line-height: 2;">
+                            <li><strong>React Router:</strong> Multi-page navigation</li>
+                            <li><strong>State Management:</strong> React hooks + localStorage</li>
+                            <li><strong>UI Components:</strong> Custom Tailwind + shadcn/ui</li>
+                            <li><strong>Animations:</strong> CSS animations for smooth UX</li>
+                            <li><strong>SVG Graphics:</strong> Custom illustrations and icons</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Key Features Deep Dive -->
+            <section>
+                <section>
+                    <h2 class="slide-title gradient-text">Key Features</h2>
+                    <div class="two-column">
+                        <div class="feature-card">
+                            <h3>🎓 College Dropdown</h3>
+                            <p>50+ US colleges with searchable selection</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>🧠 AI Matching</h3>
+                            <p>Vector embeddings find students with similar emotions</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>💬 Smart Chat</h3>
+                            <p>AI-generated ice breakers and natural conversations</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>📅 Auto-Scheduling</h3>
+                            <p>Keyword detection triggers scheduled connects</p>
+                        </div>
+                    </div>
+                </section>
+                <section>
+                    <h2 class="slide-title gradient-text">More Features</h2>
+                    <div class="two-column">
+                        <div class="feature-card">
+                            <h3>🎉 Celebration Animations</h3>
+                            <p>Fireworks when users RSVP to meets</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>📸 Memory Wall</h3>
+                            <p>Cork board with LED lights and reflections</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>💃 Dancing Loader</h3>
+                            <p>Custom SVG animation for loading states</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>📱 Responsive Design</h3>
+                            <p>Works beautifully on all devices</p>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+            <!-- Challenges -->
+            <section>
+                <h2 class="slide-title gradient-text">Challenges We Faced</h2>
+                <div class="challenge-item">
+                    <h3>1. Vector Embedding Storage</h3>
+                    <p>Struggled with storing high-dimensional vectors in Supabase. Solved using JSONB columns and proper normalization.</p>
+                </div>
+                <div class="challenge-item">
+                    <h3>2. College Filtering Implementation</h3>
+                    <p>Updating database schema, backend endpoints, and frontend while maintaining performance required careful planning.</p>
+                </div>
+                <div class="challenge-item">
+                    <h3>3. Memory Wall Layout</h3>
+                    <p>Creating organic, overlapping layout with LED string lights connecting cards was challenging. Solved with absolute positioning and SVG paths.</p>
+                </div>
+                <div class="challenge-item">
+                    <h3>4. AI Response Quality</h3>
+                    <p>Ensuring warm, genuine, varied-length reflections required careful prompt engineering and temperature tuning.</p>
+                </div>
+            </section>
+
+            <!-- Accomplishments -->
+            <section>
+                <h2 class="slide-title gradient-text">What We're Proud Of</h2>
+                <div class="accomplishment-item">
+                    <h3>✅ Seamless AI Integration</h3>
+                    <p>Successfully integrated multiple OpenAI endpoints (embeddings, chat completions) for cohesive user experience.</p>
+                </div>
+                <div class="accomplishment-item">
+                    <h3>✅ Beautiful Memory Wall</h3>
+                    <p>Created aesthetically pleasing Memory Wall with realistic cork board, organic card placement, dynamic LED lights, and hover interactions.</p>
+                </div>
+                <div class="accomplishment-item">
+                    <h3>✅ Smart Scheduling System</h3>
+                    <p>Built intuitive scheduling with keyword detection, RSVP system, and celebration animations.</p>
+                </div>
+                <div class="accomplishment-item">
+                    <h3>✅ Complete User Journey</h3>
+                    <p>Designed full flow from interest sharing → matching → chatting → scheduling → memory collection.</p>
+                </div>
+            </section>
+
+            <!-- What We Learned -->
+            <section>
+                <h2 class="slide-title gradient-text">What We Learned</h2>
+                <div class="two-column">
+                    <div>
+                        <ul style="font-size: 0.9em; line-height: 2;">
+                            <li><strong>Vector Embeddings:</strong> Deep understanding of semantic similarity matching</li>
+                            <li><strong>AI Prompt Engineering:</strong> Crafting prompts for natural, varied responses</li>
+                            <li><strong>SVG Animation:</strong> Complex animations and coordinate systems</li>
+                            <li><strong>State Persistence:</strong> Managing state across components</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul style="font-size: 0.9em; line-height: 2;">
+                            <li><strong>UX Design:</strong> Creating intuitive interfaces for complex workflows</li>
+                            <li><strong>Full-Stack Integration:</strong> Connecting React with FastAPI seamlessly</li>
+                            <li><strong>Database Design:</strong> Optimizing for vector similarity searches</li>
+                            <li><strong>College Filtering:</strong> Efficient querying with indexed columns</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- What's Next -->
+            <section>
+                <h2 class="slide-title gradient-text">What's Next for Connectify</h2>
+                <div class="two-column">
+                    <div>
+                        <h3>🚀 Immediate Goals</h3>
+                        <ul style="font-size: 0.85em; line-height: 2;">
+                            <li>Real-time messaging with WebSockets</li>
+                            <li>Enhanced matching algorithm</li>
+                            <li>User profiles with photos</li>
+                            <li>Mobile apps (iOS & Android)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>🌟 Future Vision</h3>
+                        <ul style="font-size: 0.85em; line-height: 2;">
+                            <li>Safety & moderation features</li>
+                            <li>Analytics & insights dashboard</li>
+                            <li>Calendar integration</li>
+                            <li>Gamification & achievements</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Demo/Stats Slide -->
+            <section>
+                <h2 class="slide-title gradient-text">Impact & Statistics</h2>
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+                    <div class="stats-box">
+                        <div class="stats-number">50+</div>
+                        <div>US Colleges</div>
+                    </div>
+                    <div class="stats-box">
+                        <div class="stats-number">50%+</div>
+                        <div>Similarity Threshold</div>
+                    </div>
+                    <div class="stats-box">
+                        <div class="stats-number">1536</div>
+                        <div>Vector Dimensions</div>
+                    </div>
+                    <div class="stats-box">
+                        <div class="stats-number">100%</div>
+                        <div>College-Specific</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Thank You -->
+            <section>
+                <div class="logo-container">
+                    <div class="emoji-large">🎓</div>
+                    <h1 class="gradient-text" style="font-size: 3em; margin: 30px 0;">Thank You!</h1>
+                    <h2 style="color: #4a5568; font-size: 1.5em; margin-top: 40px;">
+                        Questions?
+                    </h2>
+                    <div class="highlight-box" style="margin-top: 40px; text-align: center;">
+                        <p style="font-size: 1.2em; margin: 0;">
+                            <strong>Connectify</strong> - Connecting College Students Through Shared Emotions
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            controls: true,
+            progress: true,
+            center: true,
+            transition: 'slide',
+            backgroundTransition: 'fade'
+        });
+    </script>
+</body>
+</html>
+
